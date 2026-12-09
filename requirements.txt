@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+nibabel
+torch
+torchvision
+monai==1.5.2
+SimpleITK
+matplotlib
+tqdm
+pillow
+joblib
+statsmodels
